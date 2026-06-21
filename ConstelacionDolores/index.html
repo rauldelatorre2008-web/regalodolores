@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felices 18, Dolores 💙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="music" loop>
+        <source src="akaza.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Pantalla inicial -->
+    <section id="intro">
+
+        <div id="starsContainer"></div>
+
+        <div class="intro-content">
+            <h1>Felices 18, Dolores 💙</h1>
+
+            <button id="enterBtn">
+                Visitar nuestra constelación ✨
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Constelación -->
+    <section id="constellation">
+
+        <div id="spaceBackground"></div>
+
+        <svg id="constellationLines"></svg>
+
+        <!-- Estrellas -->
+
+        <div class="star" data-memory="1" style="top:15%; left:12%;">⭐</div>
+        <div class="star" data-memory="2" style="top:28%; left:35%;">⭐</div>
+        <div class="star" data-memory="3" style="top:16%; left:62%;">⭐</div>
+        <div class="star" data-memory="4" style="top:38%; left:82%;">⭐</div>
+        <div class="star" data-memory="5" style="top:72%; left:72%;">⭐</div>
+        <div class="star" data-memory="6" style="top:78%; left:45%;">⭐</div>
+        <div class="star" data-memory="7" style="top:62%; left:18%;">⭐</div>
+        <div class="star" data-memory="8" style="top:45%; left:55%;">⭐</div>
+
+        <!-- Estrella del futuro -->
+
+        <div id="futureStar">
+            ✨
+        </div>
+
+        <!-- Ventana de recuerdos -->
+
+        <div id="memoryModal">
+
+            <div id="memoryBox">
+
+                <button id="closeModal">✕</button>
+
+                <img id="memoryImage" src="" alt="Recuerdo">
+
+                <p id="memoryText"></p>
+
+            </div>
+
+        </div>
+
+        <!-- Ventana final -->
+
+        <div id="futureModal">
+
+            <div id="futureBox">
+
+                <button id="closeFuture">✕</button>
+
+                <h2>
+                    Aunque todo esto sea genial, aún queda lo más importante: nuestro futuro juntos.
+                </h2>
+
+                <p>
+                    Aún quedan películas y series por ver, aún hay fotos que todavía no nos hemos sacado, aún nos quedan noches jugando y riéndonos juntos y aún quedan lugares que visitar.
+                </p>
+
+                <h3>
+                    Y todo ello, sin ninguna excepción, lo quiero hacer junto a ti, mi vida. 💙
+                </h3>
+
+            </div>
+
+        </div>
+
+        <!-- Música -->
+
+        <button id="musicBtn">
+            🎵
+        </button>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

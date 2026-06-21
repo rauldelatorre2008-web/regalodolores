@@ -1,0 +1,285 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    overflow:hidden;
+    background:#020617;
+}
+
+/* INTRO */
+
+#intro{
+    width:100vw;
+    height:100vh;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    radial-gradient(circle at center,#0b1736 0%,#020617 70%);
+}
+
+.intro-content{
+    z-index:10;
+}
+
+h1{
+    color:white;
+    font-size:4rem;
+    margin-bottom:30px;
+    text-shadow:0 0 25px #7dd3fc;
+}
+
+#enterBtn{
+    padding:18px 35px;
+    font-size:1.2rem;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    background:#7dd3fc;
+    transition:.3s;
+}
+
+#enterBtn:hover{
+    transform:scale(1.05);
+}
+
+/* CONSTELACIÓN */
+
+#constellation{
+    display:none;
+    width:100vw;
+    height:100vh;
+    position:relative;
+    background:
+    radial-gradient(circle at center,#0b1736 0%,#020617 80%);
+}
+
+#spaceBackground{
+    position:absolute;
+    inset:0;
+}
+
+/* ESTRELLAS DE FONDO */
+
+.bg-star{
+    position:absolute;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{
+        opacity:.2;
+    }
+
+    to{
+        opacity:1;
+    }
+}
+
+/* CORAZONES */
+
+.heart{
+    position:absolute;
+    color:#7dd3fc;
+    opacity:.08;
+    font-size:50px;
+    animation:floatHeart 25s linear infinite;
+}
+
+@keyframes floatHeart{
+
+    from{
+        transform:translateY(120vh);
+    }
+
+    to{
+        transform:translateY(-150px);
+    }
+
+}
+
+/* SVG */
+
+#constellationLines{
+    position:absolute;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+}
+
+line{
+    stroke:#7dd3fc;
+    stroke-width:2;
+    opacity:.35;
+}
+
+/* ESTRELLAS */
+
+.star{
+    position:absolute;
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    background:#7dd3fc;
+    box-shadow:
+        0 0 10px #7dd3fc,
+        0 0 25px #7dd3fc;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.star:hover{
+    transform:scale(1.3);
+}
+
+.star.visited{
+    background:white;
+    box-shadow:
+        0 0 15px white,
+        0 0 35px #7dd3fc;
+}
+
+.star.flash{
+    animation:flash 1s ease;
+}
+
+@keyframes flash{
+
+    50%{
+        transform:scale(2);
+        box-shadow:
+        0 0 30px white,
+        0 0 60px #7dd3fc,
+        0 0 100px #7dd3fc;
+    }
+
+}
+
+/* ESTRELLA FUTURO */
+
+#futureStar{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    background:#1e293b;
+    color:white;
+    cursor:not-allowed;
+    opacity:.4;
+    transition:.4s;
+}
+
+#futureStar.unlocked{
+    opacity:1;
+    cursor:pointer;
+    background:#7dd3fc;
+    box-shadow:
+        0 0 25px white,
+        0 0 50px #7dd3fc,
+        0 0 90px #7dd3fc;
+}
+
+/* MODALES */
+
+#memoryModal,
+#futureModal{
+    position:fixed;
+    inset:0;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    background:rgba(0,0,0,.75);
+    z-index:100;
+}
+
+#memoryBox,
+#futureBox{
+    width:850px;
+    max-width:90%;
+    background:#0f172a;
+    border:2px solid #7dd3fc;
+    border-radius:25px;
+    padding:25px;
+    text-align:center;
+    color:white;
+    position:relative;
+}
+
+/* IMAGENES */
+
+#memoryImage{
+    width:100%;
+    height:500px;
+    object-fit:contain;
+    border-radius:15px;
+    margin-bottom:20px;
+    background:black;
+}
+
+#memoryText{
+    font-size:1.3rem;
+    line-height:1.8;
+}
+
+/* FUTURO */
+
+#futureBox h2{
+    font-size:2rem;
+    margin-bottom:25px;
+}
+
+#futureBox p{
+    font-size:1.3rem;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+#futureBox h3{
+    color:#7dd3fc;
+    font-size:1.4rem;
+}
+
+/* BOTONES CERRAR */
+
+#closeModal,
+#closeFuture{
+    position:absolute;
+    top:15px;
+    right:15px;
+    border:none;
+    background:none;
+    color:white;
+    font-size:1.5rem;
+    cursor:pointer;
+}
+
+/* MUSICA */
+
+#musicBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    background:#7dd3fc;
+    font-size:1.4rem;
+    z-index:200;
+}
